@@ -12,7 +12,7 @@ import os
 
 ENTRY = (
     "All 847 tests pass. The app still does nothing, "
-    "but now I can prove it does nothing 847 different ways."
+    "but now I can prove it does nothing 847 peer-reviewed ways."
 )
 
 
